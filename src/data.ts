@@ -1,0 +1,454 @@
+export type IconKey =
+  | 'Smartphone'
+  | 'Code2'
+  | 'Layers'
+  | 'Database'
+  | 'Cloud'
+  | 'Cpu'
+  | 'GitBranch'
+  | 'TestTube'
+  | 'Music'
+  | 'CreditCard'
+  | 'Radio'
+  | 'Activity'
+  | 'Wifi'
+  | 'Boxes'
+  | 'Compass'
+  | 'Shield'
+  | 'Terminal'
+  | 'Zap'
+  | 'Workflow'
+  | 'ShoppingBag'
+  | 'ScanBarcode'
+  | 'Film'
+  | 'MapPin'
+  | 'ExternalLink'
+  | 'Github'
+  | 'Linkedin'
+  | 'Mail'
+  | 'Phone';
+
+export interface NavItem {
+  label: string;
+  href: string;
+}
+
+export interface MarqueeChip {
+  label: string;
+  icon: IconKey;
+}
+
+export interface ServiceItem {
+  number: string;
+  title: string;
+  description: string;
+}
+
+export interface ExperienceItem {
+  role: string;
+  company: string;
+  period: string;
+  location: string;
+  summary: string;
+}
+
+export interface EducationItem {
+  institution: string;
+  credential: string;
+  details: string;
+}
+
+export interface ProjectMockRow {
+  label: string;
+  meta: string;
+  accent?: string;
+}
+
+export interface ProjectItem {
+  number: string;
+  name: string;
+  category: string;
+  organization: string;
+  period: string;
+  description: string;
+  tech: string[];
+  buttonLabel: string;
+  buttonHref: string;
+  buttonExternal: boolean;
+  buttonIcon?: IconKey;
+  secondaryLink?: {
+    label: string;
+    href: string;
+  };
+  /**
+   * Optional screenshot overrides for the three visual panels.
+   * Leave undefined to render the CSS-generated showcase panels.
+   */
+  images?: {
+    topLeft?: string;
+    bottomLeft?: string;
+    right?: string;
+  };
+  visuals: {
+    topLeftGradient: string;
+    bottomLeftGradient: string;
+    rightGradient: string;
+    topLeftIcon: IconKey;
+    bottomLeftIcon: IconKey;
+    topLeftCaption: string;
+    bottomLeftCaption: string;
+    mockupSubtitle: string;
+    mockupRows: ProjectMockRow[];
+  };
+}
+
+export interface MoreWorkItem {
+  title: string;
+  description: string;
+}
+
+export const personalData = {
+  name: 'Ramez Hamdi',
+  shortName: 'ramez',
+  initials: 'RH',
+  role: 'iOS Developer (Swift, SwiftUI, UIKit, Flutter)',
+  location: 'Cairo, Egypt',
+  email: 'ramez.hamdi4work@gmail.com',
+  phone: '01092488323',
+  linkedin: 'https://www.linkedin.com/in/ramez-hamdi',
+  github: 'https://github.com/RamezHamdiSaeed',
+  portrait: '/assets/aistudio/WhatsApp_Image_2026-06-16_at_6.29.13_PM_5c94caba.jpeg',
+  heroSubtitle:
+    'an ios developer building fast, reliable and beautifully engineered mobile apps',
+  aboutText:
+    "I'm an iOS developer who builds and maintains production apps with clean architecture and scalable codebases. From a gapless crossfade audio engine at E& Egypt to payment SDKs at Fawry and cross-platform apps at Momentum Solutions, i focus on reliable, high-quality mobile experiences. Let's build something great together!",
+  aboutPills: ['Cairo, Egypt', 'Native iOS + Flutter', 'ITI Mobile Diploma'],
+  contactSubtitle: 'Open to iOS and Flutter opportunities. Say hello.',
+  copyright: '© 2026 Ramez Hamdi -- Cairo, Egypt',
+} as const;
+
+export const navLinks: NavItem[] = [
+  { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const marqueeRowOne: MarqueeChip[] = [
+  { label: 'Swift', icon: 'Code2' },
+  { label: 'SwiftUI', icon: 'Smartphone' },
+  { label: 'UIKit', icon: 'Layers' },
+  { label: 'Objective-C', icon: 'Terminal' },
+  { label: 'Combine', icon: 'Workflow' },
+  { label: 'RxSwift', icon: 'Zap' },
+  { label: 'Core Data', icon: 'Database' },
+  { label: 'SQLite', icon: 'Database' },
+  { label: 'AVAudioEngine', icon: 'Music' },
+  { label: 'Xcode Instruments', icon: 'Activity' },
+  { label: 'Alamofire', icon: 'Cloud' },
+];
+
+export const marqueeRowTwo: MarqueeChip[] = [
+  { label: 'Flutter', icon: 'Smartphone' },
+  { label: 'Dart', icon: 'Code2' },
+  { label: 'Firebase', icon: 'Cloud' },
+  { label: 'Pigeon', icon: 'Cpu' },
+  { label: 'WebSockets', icon: 'Wifi' },
+  { label: 'Clean Architecture', icon: 'Boxes' },
+  { label: 'MVVM', icon: 'Layers' },
+  { label: 'VIPER', icon: 'Compass' },
+  { label: 'SOLID', icon: 'Shield' },
+  { label: 'Git & GitHub', icon: 'GitBranch' },
+  { label: 'Unit Testing', icon: 'TestTube' },
+];
+
+export const services: ServiceItem[] = [
+  {
+    number: '01',
+    title: 'Native iOS Development',
+    description:
+      'Building production iOS apps with Swift, SwiftUI and UIKit using MVVM, VIPER and Clean Architecture for codebases that stay maintainable.',
+  },
+  {
+    number: '02',
+    title: 'Flutter Cross-Platform',
+    description:
+      'Shipping Android and iOS apps from one Flutter codebase, with native Swift integration through Pigeon platform channels when performance matters.',
+  },
+  {
+    number: '03',
+    title: 'Audio & Playback Engineering',
+    description:
+      'Designing reliable audio layers on AVAudioEngine, including gapless crossfade, autoplay and playback health monitoring.',
+  },
+  {
+    number: '04',
+    title: 'Payments & SDK Integration',
+    description:
+      'Building extensible payment SDKs and flows -- loyalty, vouchers, single, seamless and prepaid orders -- with room for third-party providers.',
+  },
+  {
+    number: '05',
+    title: 'APIs, Real-time & Analytics',
+    description:
+      'REST and WebSocket integrations, live tracking, and validated multi-provider analytics (Firehose, Firebase, Pinpoint).',
+  },
+];
+
+export const experiences: ExperienceItem[] = [
+  {
+    role: 'iOS Developer',
+    company: 'Systems, E& Egypt (formerly Etisalat Misr)',
+    period: 'Jun 2026 - Present',
+    location: 'Cairo, Egypt',
+    summary:
+      'Owner of the native audio player layer of Twist, a production hybrid music streaming app (Flutter + Swift). Built a gapless crossfade engine on a shared AVAudioEngine with dual player nodes, autoplay, and a playback health monitor. Refactored the multi-provider analytics layer (Firehose, Firebase, Pinpoint) into one validated builder. Integrated with Flutter via Pigeon and profiled with Xcode Instruments.',
+  },
+  {
+    role: 'Mobile Apps Developer',
+    company: 'Momentum Solutions Co.',
+    period: 'Aug 2025 - Jun 2026',
+    location: 'Cairo',
+    summary:
+      'Native iOS (Swift, UIKit/SwiftUI) and Flutter apps for drivers and vendors: AOLC, Shelfy Merch, Luma Tech. WebSockets, map-based tracking, Clean Architecture with Provider.',
+  },
+  {
+    role: 'iOS Developer',
+    company: 'Fawry',
+    period: 'Jul 2024 - Aug 2025',
+    location: 'Smart Village, Giza',
+    summary:
+      'Native iOS Fawry Pay SDK: loyalty, vouchers and flexible payment flows, plus extensible third-party payment methods. Contributed to the Fawry Business settings module.',
+  },
+  {
+    role: 'Mobile Apps Developer',
+    company: 'YourColor',
+    period: 'May 2022 - Oct 2022',
+    location: 'Zagazig',
+    summary:
+      'Flutter developer with exposure to wider front-end work (Flutter, Dart, Firebase, GetX).',
+  },
+];
+
+export const education: EducationItem[] = [
+  {
+    institution: 'ITI',
+    credential: '9-Month Professional Diploma, Mobile Applications Development (Native)',
+    details: 'Oct 2023 - Jun 2024 · Ismailia',
+  },
+  {
+    institution: 'Al-Shorouk Academy',
+    credential: 'B.Sc. Computer Science',
+    details: '2016 - 2020 (graduation project: Excellent)',
+  },
+];
+
+export const projects: ProjectItem[] = [
+  {
+    number: '01',
+    name: 'Twist Music',
+    category: 'Native iOS + Flutter',
+    organization: 'Systems, E& Egypt',
+    period: 'Jun 2026 - Present',
+    description:
+      'Production hybrid music streaming app. Owned the native iOS player: gapless crossfade on a shared AVAudioEngine with dual player nodes, autoplay, playback health monitor, unified analytics builder validated across song, radio, podcast and audiobook events.',
+    tech: ['Swift', 'AVAudioEngine', 'Flutter', 'Pigeon', 'Firebase', 'Pinpoint'],
+    buttonLabel: 'View on App Store',
+    buttonHref: 'https://apps.apple.com/eg/app/twist-music-podcast-radio/id1455541837',
+    buttonExternal: true,
+    buttonIcon: 'ExternalLink',
+    secondaryLink: {
+      label: 'music.twistmena.com',
+      href: 'https://music.twistmena.com',
+    },
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(135deg, #18011F 0%, #7621B0 55%, #B600A8 100%)',
+      bottomLeftGradient:
+        'linear-gradient(145deg, #120618 0%, #581585 45%, #BE4C00 100%)',
+      rightGradient:
+        'linear-gradient(160deg, #1C0524 0%, #6D1B9E 52%, #B600A8 85%, #BE4C00 100%)',
+      topLeftIcon: 'Music',
+      bottomLeftIcon: 'Radio',
+      topLeftCaption: 'Gapless AVAudioEngine',
+      bottomLeftCaption: 'Dual Player Nodes',
+      mockupSubtitle: 'Audio Player · Swift + Pigeon',
+      mockupRows: [
+        { label: 'Crossfade Engine', meta: '0ms gap', accent: '#B600A8' },
+        { label: 'Playback Monitor', meta: 'Healthy', accent: '#7621B0' },
+        { label: 'Analytics Builder', meta: '3 sinks', accent: '#BE4C00' },
+      ],
+    },
+  },
+  {
+    number: '02',
+    name: 'Luma Tech',
+    category: 'Flutter',
+    organization: 'Momentum Solutions',
+    period: 'Dec 2025 - Jun 2026',
+    description:
+      'Cross-platform app for drivers and vendors: real-time order status, live driver tracking, map navigation, vendor monitoring of drivers per order.',
+    tech: ['Flutter', 'WebSockets', 'Provider', 'Clean Architecture'],
+    buttonLabel: 'Case Study',
+    buttonHref: '#contact',
+    buttonExternal: false,
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(135deg, #16041D 0%, #8A158E 55%, #BE4C00 100%)',
+      bottomLeftGradient:
+        'linear-gradient(155deg, #18011F 0%, #4E1B8A 58%, #9D2493 100%)',
+      rightGradient:
+        'linear-gradient(150deg, #190521 0%, #7621B0 48%, #BE4C00 100%)',
+      topLeftIcon: 'MapPin',
+      bottomLeftIcon: 'Wifi',
+      topLeftCaption: 'Live Map Navigation',
+      bottomLeftCaption: 'WebSocket Order Sync',
+      mockupSubtitle: 'Fleet Dispatch · Live View',
+      mockupRows: [
+        { label: 'Driver Route #412', meta: 'En route', accent: '#BE4C00' },
+        { label: 'Order Socket Stream', meta: 'Live', accent: '#B600A8' },
+        { label: 'Vendor Dispatch', meta: '14 active', accent: '#7621B0' },
+      ],
+    },
+  },
+  {
+    number: '03',
+    name: 'Shelfy Merch',
+    category: 'Native iOS',
+    organization: 'Momentum Solutions',
+    period: 'Sep 2025 - Dec 2025',
+    description:
+      'Retail shelf management with barcode scanning, inventory tracking (available, missing, expired, quantities), analytics/reporting and representative attendance.',
+    tech: ['Swift', 'UIKit'],
+    buttonLabel: 'Case Study',
+    buttonHref: '#contact',
+    buttonExternal: false,
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(140deg, #1B0422 0%, #9E1499 50%, #7621B0 100%)',
+      bottomLeftGradient:
+        'linear-gradient(135deg, #18011F 0%, #6D1D8E 55%, #C45308 100%)',
+      rightGradient:
+        'linear-gradient(165deg, #16021D 0%, #7B1E9F 50%, #B600A8 100%)',
+      topLeftIcon: 'ScanBarcode',
+      bottomLeftIcon: 'Activity',
+      topLeftCaption: 'Fast Barcode Capture',
+      bottomLeftCaption: 'Shelf Audit Reports',
+      mockupSubtitle: 'Retail Ops · UIKit',
+      mockupRows: [
+        { label: 'SKU Stock Scan', meta: '248 items', accent: '#B600A8' },
+        { label: 'Expiry & Missing', meta: '4 flagged', accent: '#BE4C00' },
+        { label: 'Rep Attendance', meta: 'Checked in', accent: '#7621B0' },
+      ],
+    },
+  },
+  {
+    number: '04',
+    name: 'Fawry Pay SDK',
+    category: 'Native iOS SDK',
+    organization: 'Fawry',
+    period: 'Jul 2024 - Jul 2025',
+    description:
+      'Loyalty, vouchers, and flexible payment flows (single, seamless, prepaid orders) with extensible hooks for third-party payment methods.',
+    tech: ['Swift', 'UIKit', 'iOS SDK'],
+    buttonLabel: 'Case Study',
+    buttonHref: '#contact',
+    buttonExternal: false,
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(130deg, #18011F 0%, #641E96 45%, #BE4C00 100%)',
+      bottomLeftGradient:
+        'linear-gradient(150deg, #140219 0%, #A60A9D 58%, #7621B0 100%)',
+      rightGradient:
+        'linear-gradient(155deg, #18011F 0%, #7621B0 45%, #B600A8 78%, #BE4C00 100%)',
+      topLeftIcon: 'CreditCard',
+      bottomLeftIcon: 'Shield',
+      topLeftCaption: 'Modular Checkout SDK',
+      bottomLeftCaption: 'Loyalty & Vouchers',
+      mockupSubtitle: 'Payment Flows · iOS SDK',
+      mockupRows: [
+        { label: 'Seamless Order', meta: 'Tokenized', accent: '#7621B0' },
+        { label: 'Loyalty & Voucher', meta: 'Applied', accent: '#BE4C00' },
+        { label: '3P Provider Hook', meta: 'Extensible', accent: '#B600A8' },
+      ],
+    },
+  },
+  {
+    number: '05',
+    name: 'Trendy',
+    category: 'Final Project, ITI',
+    organization: 'ITI',
+    period: 'Jun 2024',
+    description:
+      'Mobile commerce app with product browsing, cart, checkout and payment integration, focused on performance and UX.',
+    tech: ['Swift', 'Native iOS'],
+    buttonLabel: 'View on GitHub',
+    buttonHref: personalData.github,
+    buttonExternal: true,
+    buttonIcon: 'Github',
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(135deg, #1B0322 0%, #B600A8 55%, #BE4C00 100%)',
+      bottomLeftGradient:
+        'linear-gradient(145deg, #15031B 0%, #7621B0 60%, #9E1B8E 100%)',
+      rightGradient:
+        'linear-gradient(160deg, #18011F 0%, #9A0E95 50%, #BE4C00 100%)',
+      topLeftIcon: 'ShoppingBag',
+      bottomLeftIcon: 'Smartphone',
+      topLeftCaption: 'Curated Storefront',
+      bottomLeftCaption: 'Smooth Checkout UX',
+      mockupSubtitle: 'Commerce · Native Swift',
+      mockupRows: [
+        { label: 'Catalog Browse', meta: '60fps list', accent: '#B600A8' },
+        { label: 'Cart Summary', meta: '3 items', accent: '#7621B0' },
+        { label: 'Express Checkout', meta: 'Verified', accent: '#BE4C00' },
+      ],
+    },
+  },
+  {
+    number: '06',
+    name: 'MyCima',
+    category: 'Flutter',
+    organization: 'YourColor',
+    period: 'May 2022 - Oct 2022',
+    description:
+      'Flutter mobile app built as an early version of the MyCima website.',
+    tech: ['Flutter', 'Dart', 'GetX'],
+    buttonLabel: 'Case Study',
+    buttonHref: '#contact',
+    buttonExternal: false,
+    visuals: {
+      topLeftGradient:
+        'linear-gradient(140deg, #18011F 0%, #6A1CA0 52%, #B600A8 100%)',
+      bottomLeftGradient:
+        'linear-gradient(155deg, #140319 0%, #862189 48%, #BE4C00 100%)',
+      rightGradient:
+        'linear-gradient(155deg, #16031C 0%, #7621B0 55%, #B600A8 100%)',
+      topLeftIcon: 'Film',
+      bottomLeftIcon: 'Layers',
+      topLeftCaption: 'Media Discovery',
+      bottomLeftCaption: 'GetX State Flow',
+      mockupSubtitle: 'Streaming Catalog · Flutter',
+      mockupRows: [
+        { label: 'Featured Releases', meta: 'Updated', accent: '#B600A8' },
+        { label: 'Watchlist Sync', meta: 'GetX', accent: '#7621B0' },
+        { label: 'Category Filters', meta: 'Instant', accent: '#BE4C00' },
+      ],
+    },
+  },
+];
+
+export const moreWork: MoreWorkItem[] = [
+  {
+    title: 'AOLC',
+    description: 'Momentum Solutions, technical support and client-requested updates',
+  },
+  {
+    title: 'Fawry Business',
+    description: 'Settings module in the native iOS app',
+  },
+  {
+    title: 'Furniture Visualizer',
+    description: 'Unity + Vuforia AR graduation project (Al-Shorouk Academy)',
+  },
+];
