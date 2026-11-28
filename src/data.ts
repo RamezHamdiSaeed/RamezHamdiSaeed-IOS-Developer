@@ -105,6 +105,7 @@ export interface ProjectItem {
 export interface MoreWorkItem {
   title: string;
   description: string;
+  href?: string;
 }
 
 export const personalData = {
@@ -114,19 +115,21 @@ export const personalData = {
   role: 'iOS Developer (Swift, SwiftUI, UIKit, Flutter)',
   location: 'Cairo, Egypt',
   email: 'ramez.hamdi4work@gmail.com',
-  phone: '01092488323',
+  phone: '+201092488323',
+  phoneDisplay: '+20 109 248 8323',
+  siteUrl: 'https://ramez-hamdi-saeed-ios-developer-tmn.vercel.app',
   linkedin: 'https://www.linkedin.com/in/ramez-hamdi',
   github: 'https://github.com/RamezHamdiSaeed',
   cvUrl: '/assets/aistudio/Ramez_Hamdi_Saeed-IOS-CV_e178c6c5.pdf',
   cvPages: ['/assets/cv-page-1.png', '/assets/cv-page-2.png'],
   portrait: '/src/assets/images/ramez_apple_portrait_1795854482585.jpg',
   heroSubtitle:
-    'an ios developer building fast, reliable and beautifully engineered mobile apps',
+    'an iOS developer building fast, reliable and beautifully engineered mobile apps',
   aboutText:
-    "I'm an iOS developer who builds and maintains production apps with clean architecture and scalable codebases. From a gapless crossfade audio engine at E& Egypt to payment SDKs at Fawry and cross-platform apps at Momentum Solutions, i focus on reliable, high-quality mobile experiences. Let's build something great together!",
-  aboutPills: ['Cairo, Egypt', 'Native iOS + Flutter', 'ITI Mobile Diploma'],
-  contactSubtitle: 'Open to iOS and Flutter opportunities. Say hello.',
-  copyright: '© 2026 Ramez Hamdi -- Cairo, Egypt',
+    "I'm an iOS developer with 2+ years building and maintaining production apps with clean architecture and scalable codebases. From a gapless crossfade audio engine at E& Egypt to payment SDKs at Fawry and cross-platform apps at Momentum Solutions, I focus on reliable, high-quality mobile experiences. Let's build something great together!",
+  aboutPills: ['Cairo, Egypt', '2+ years iOS · 1+ year Flutter', 'ITI Mobile Diploma'],
+  contactSubtitle: 'Open to remote iOS and Flutter roles. Say hello.',
+  copyright: '© 2026 Ramez Hamdi · Cairo, Egypt',
 } as const;
 
 export const navLinks: NavItem[] = [
@@ -187,7 +190,7 @@ export const services: ServiceItem[] = [
     number: '04',
     title: 'Payments & SDK Integration',
     description:
-      'Building extensible payment SDKs and flows -- loyalty, vouchers, single, seamless and prepaid orders -- with room for third-party providers.',
+      'Building extensible payment SDKs and payment flows: loyalty, vouchers, single, seamless and prepaid orders, with room for third-party providers.',
   },
   {
     number: '05',
@@ -201,7 +204,7 @@ export const experiences: ExperienceItem[] = [
   {
     role: 'iOS Developer',
     company: 'Systems, E& Egypt (formerly Etisalat Misr)',
-    period: 'Jun 2026 - Present',
+    period: 'Jun 2026 – Present',
     location: 'Cairo, Egypt',
     summary:
       'Owner of the native audio player layer of Twist, a production hybrid music streaming app (Flutter + Swift). Built a gapless crossfade engine on a shared AVAudioEngine with dual player nodes, autoplay, and a playback health monitor. Refactored the multi-provider analytics layer (Firehose, Firebase, Pinpoint) into one validated builder. Integrated with Flutter via Pigeon and profiled with Xcode Instruments.',
@@ -251,7 +254,7 @@ export const projects: ProjectItem[] = [
     name: 'Twist Music',
     category: 'Native iOS + Flutter',
     organization: 'Systems, E& Egypt',
-    period: 'Jun 2026 - Present',
+    period: 'Jun 2026 – Present',
     description:
       'Production hybrid music streaming app. Owned the native iOS player: gapless crossfade on a shared AVAudioEngine with dual player nodes, autoplay, playback health monitor, unified analytics builder validated across song, radio, podcast and audiobook events.',
     tech: ['Swift', 'AVAudioEngine', 'Flutter', 'Pigeon', 'Firebase', 'Pinpoint'],
@@ -442,8 +445,19 @@ export const projects: ProjectItem[] = [
 
 export const moreWork: MoreWorkItem[] = [
   {
+    title: 'Ramezify',
+    description: 'Spotify-style client built twice: once in SwiftUI, once in Flutter.',
+    href: 'https://github.com/RamezHamdiSaeed/Ramezify_SwiftUI',
+  },
+  {
+    title: 'StreamFlix',
+    description: 'Netflix-style streaming app in Swift.',
+    href: 'https://github.com/RamezHamdiSaeed/StreamFlix',
+  },
+  {
     title: 'AOLC',
     description: 'Momentum Solutions, technical support and client-requested updates',
+    href: 'https://apps.apple.com/us/app/aolc/id6745755066',
   },
   {
     title: 'Fawry Business',
@@ -451,6 +465,6 @@ export const moreWork: MoreWorkItem[] = [
   },
   {
     title: 'Furniture Visualizer',
-    description: 'Unity + Vuforia AR graduation project (Al-Shorouk Academy)',
+    description: 'Unity + Vuforia AR graduation project (Al-Shourouk Academy)',
   },
 ];

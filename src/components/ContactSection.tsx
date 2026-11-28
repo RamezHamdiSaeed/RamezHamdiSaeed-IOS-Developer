@@ -78,8 +78,20 @@ export function ContactSection({ onOpenCv }: ContactSectionProps) {
               <span>View CV</span>
             </button>
           </div>
-          <p className="mt-5 text-[#5BC0BE]/80 font-light text-xs sm:text-sm tracking-wide">
-            {personalData.email} · {personalData.phone}
+          <p className="mt-5 text-[#A9DCE0]/90 font-light text-xs sm:text-sm tracking-wide">
+            <a
+              href={`mailto:${personalData.email}`}
+              className="hover:text-[#5BC0BE] underline-offset-4 hover:underline"
+            >
+              {personalData.email}
+            </a>
+            {' · '}
+            <a
+              href={`tel:${personalData.phone}`}
+              className="hover:text-[#5BC0BE] underline-offset-4 hover:underline"
+            >
+              {personalData.phoneDisplay}
+            </a>
           </p>
         </FadeIn>
 

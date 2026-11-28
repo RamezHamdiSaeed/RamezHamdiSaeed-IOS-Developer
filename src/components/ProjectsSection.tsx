@@ -318,19 +318,41 @@ export function ProjectsSection() {
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {moreWork.map((item) => (
-              <div
-                key={item.title}
-                className="rounded-3xl border border-[#3A506B]/70 bg-[#1C2541]/60 p-6 transition-colors duration-200 hover:border-[#5BC0BE]/70"
-              >
-                <h4 className="text-[#E6F1F5] font-semibold uppercase tracking-wide text-base sm:text-lg">
-                  {item.title}
-                </h4>
-                <p className="text-[#E6F1F5]/70 font-light text-sm sm:text-base leading-relaxed mt-1.5">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+            {moreWork.map((item) => {
+              const cardClass =
+                'rounded-3xl border border-[#3A506B]/70 bg-[#1C2541]/60 p-6 transition-colors duration-200 hover:border-[#5BC0BE]/70';
+              const cardInner = (
+                <>
+                  <h4 className="text-[#E6F1F5] font-semibold uppercase tracking-wide text-base sm:text-lg">
+                    {item.title}
+                  </h4>
+                  <p className="text-[#E6F1F5]/70 font-light text-sm sm:text-base leading-relaxed mt-1.5">
+                    {item.description}
+                  </p>
+                  {item.href && (
+                    <span className="mt-3 inline-flex items-center gap-1.5 text-[#5BC0BE] text-xs uppercase tracking-widest">
+                      <span>View</span>
+                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                    </span>
+                  )}
+                </>
+              );
+              return item.href ? (
+                <a
+                  key={item.title}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={cardClass}
+                >
+                  {cardInner}
+                </a>
+              ) : (
+                <div key={item.title} className={cardClass}>
+                  {cardInner}
+                </div>
+              );
+            })}
           </div>
         </FadeIn>
       </div>
