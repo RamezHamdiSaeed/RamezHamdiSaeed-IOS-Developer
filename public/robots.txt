@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramez-hamdi-saeed-ios-developer-tmn.vercel.app/sitemap.xml
