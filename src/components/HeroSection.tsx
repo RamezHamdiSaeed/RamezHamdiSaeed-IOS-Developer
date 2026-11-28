@@ -39,8 +39,8 @@ export function HeroSection({ onOpenCv }: HeroSectionProps) {
       {/* Main oversized display heading */}
       <div className="relative z-20 w-full overflow-hidden px-3 sm:px-6 flex-1 flex flex-col justify-start">
         <FadeIn delay={0.15} y={40} className="w-full">
-          <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center text-[13vw] sm:text-[14vw] md:text-[15vw] lg:text-[16vw] mt-6 sm:mt-4 md:-mt-5 select-none">
-            Hi, i&apos;m {personalData.shortName}
+          <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center text-[12.5vw] sm:text-[13.5vw] md:text-[14.5vw] lg:text-[15.2vw] mt-6 sm:mt-4 md:-mt-5 select-none">
+            Hi, I&apos;m {personalData.shortName}
           </h1>
         </FadeIn>
       </div>
