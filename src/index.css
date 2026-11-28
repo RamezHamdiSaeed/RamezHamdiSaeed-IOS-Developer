@@ -10,8 +10,8 @@
   }
 
   html {
-    background-color: #0C0C0C;
-    color: #D7E2EA;
+    background-color: #0B132B;
+    color: #E6F1F5;
     font-family: 'Kanit', sans-serif;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
@@ -26,52 +26,87 @@
 
   body,
   #root {
-    background-color: #0C0C0C;
+    background-color: #0B132B;
     font-family: 'Kanit', sans-serif;
     min-height: 100%;
   }
 
   a:focus-visible,
   button:focus-visible {
-    outline: 2px solid #D7E2EA;
+    outline: 2px solid #5BC0BE;
     outline-offset: 3px;
   }
 }
 
 .hero-heading {
-  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+  background: linear-gradient(180deg, #5BC0BE 0%, #A9DCE0 48%, #EEF7F8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .contact-btn {
-  background: linear-gradient(123deg, #18011F 7%, #B600A8 37%, #7621B0 72%, #BE4C00 100%);
-  box-shadow: 0px 4px 4px rgba(181, 1, 167, 0.25), 4px 4px 12px #7721B1 inset;
+  background: linear-gradient(123deg, #0B132B 6%, #1C2541 34%, #3A506B 66%, #5BC0BE 100%);
+  box-shadow: 0px 4px 16px rgba(91, 192, 190, 0.28), 4px 4px 12px rgba(91, 192, 190, 0.45) inset;
   outline: 2px solid #FFFFFF;
   outline-offset: -3px;
 }
 
 .contact-btn:focus-visible {
-  outline: 2px solid #FFFFFF;
+  outline: 2px solid #5BC0BE;
   outline-offset: 4px;
 }
 
 .arch-portrait-glow {
-  box-shadow: 0 0 120px rgba(118, 33, 176, 0.35);
+  box-shadow: 0 0 120px rgba(91, 192, 190, 0.32);
 }
 
 .glass-tile-glow {
-  box-shadow: 0 0 64px rgba(118, 33, 176, 0.26), inset 0 1px 0 rgba(215, 226, 234, 0.22);
+  box-shadow: 0 0 64px rgba(91, 192, 190, 0.22), inset 0 1px 0 rgba(91, 192, 190, 0.32);
 }
 
 .panel-grid-overlay {
   background-image:
-    linear-gradient(rgba(215, 226, 234, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(215, 226, 234, 0.08) 1px, transparent 1px);
+    linear-gradient(rgba(91, 192, 190, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 192, 190, 0.1) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
 .timeline-dot-glow {
-  box-shadow: 0 0 18px rgba(182, 0, 168, 0.75), 0 0 6px rgba(215, 226, 234, 0.8);
+  box-shadow: 0 0 18px rgba(91, 192, 190, 0.8), 0 0 6px rgba(230, 241, 245, 0.9);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body,
+  #root {
+    background: #FFFFFF !important;
+    color: #0B132B !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-print-backdrop {
+    position: static !important;
+    background: transparent !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .cv-print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
 }

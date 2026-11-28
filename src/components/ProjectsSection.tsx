@@ -33,7 +33,7 @@ function ProjectCard({
 
   const cardInner = (
     <article
-      className="w-full rounded-[40px] sm:rounded-[50px] md:rounded-[60px] border-2 border-[#D7E2EA] bg-[#0C0C0C] p-4 sm:p-6 md:p-8 shadow-[0_-14px_45px_rgba(0,0,0,0.75)]"
+      className="w-full rounded-[40px] sm:rounded-[50px] md:rounded-[60px] border-2 border-[#5BC0BE]/70 bg-[#0B132B] p-4 sm:p-6 md:p-8 shadow-[0_-14px_45px_rgba(4,9,22,0.8)]"
       style={
         reducedMotion
           ? undefined
@@ -46,12 +46,12 @@ function ProjectCard({
       {/* Top row: number, metadata, title, description, tech chips, CTA */}
       <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5 lg:gap-8">
         <div className="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 md:gap-8 flex-1 min-w-0">
-          <span className="font-black leading-none tabular-nums text-[clamp(2.75rem,7vw,92px)] text-[#D7E2EA] shrink-0">
+          <span className="font-black leading-none tabular-nums text-[clamp(2.75rem,7vw,92px)] text-[#5BC0BE] shrink-0">
             {project.number}
           </span>
 
           <div className="flex flex-col gap-2 min-w-0">
-            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs sm:text-sm uppercase tracking-widest text-[#D7E2EA]/65 font-medium">
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs sm:text-sm uppercase tracking-widest text-[#5BC0BE]/85 font-medium">
               <span>{project.category}</span>
               <span aria-hidden="true">·</span>
               <span>{project.organization}</span>
@@ -59,11 +59,11 @@ function ProjectCard({
               <span className="tabular-nums">{project.period}</span>
             </div>
 
-            <h3 className="text-[#D7E2EA] font-black uppercase tracking-tight leading-none text-[clamp(1.6rem,3.4vw,2.75rem)]">
+            <h3 className="text-[#E6F1F5] font-black uppercase tracking-tight leading-none text-[clamp(1.6rem,3.4vw,2.75rem)]">
               {project.name}
             </h3>
 
-            <p className="text-[#D7E2EA]/75 font-light leading-relaxed max-w-2xl text-[clamp(0.85rem,1.35vw,1.05rem)]">
+            <p className="text-[#E6F1F5]/80 font-light leading-relaxed max-w-2xl text-[clamp(0.85rem,1.35vw,1.05rem)]">
               {project.description}
             </p>
 
@@ -72,7 +72,7 @@ function ProjectCard({
                 href={project.secondaryLink.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm text-[#D7E2EA]/85 hover:text-white underline underline-offset-4 decoration-[#D7E2EA]/40 w-fit transition-colors duration-200"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm text-[#5BC0BE] hover:text-[#E6F1F5] underline underline-offset-4 decoration-[#5BC0BE]/50 w-fit transition-colors duration-200"
               >
                 <span>{project.secondaryLink.label}</span>
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -83,7 +83,7 @@ function ProjectCard({
               {project.tech.map((techItem) => (
                 <span
                   key={techItem}
-                  className="text-[#D7E2EA]/90 text-[11px] sm:text-xs font-light uppercase tracking-wider border border-[#D7E2EA]/25 rounded-full px-3 py-1 whitespace-nowrap"
+                  className="text-[#E6F1F5]/90 text-[11px] sm:text-xs font-light uppercase tracking-wider border border-[#3A506B] bg-[#1C2541]/70 rounded-full px-3 py-1 whitespace-nowrap"
                 >
                   {techItem}
                 </span>
@@ -113,7 +113,7 @@ function ProjectCard({
         <div className="md:col-span-5 flex flex-col gap-3 sm:gap-4">
           {/* Left top panel */}
           <div
-            className="relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] h-[clamp(130px,16vw,230px)] border border-[#D7E2EA]/15 flex items-end p-5 sm:p-6"
+            className="relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] h-[clamp(130px,16vw,230px)] border border-[#5BC0BE]/25 flex items-end p-5 sm:p-6"
             style={{ background: project.visuals.topLeftGradient }}
           >
             {project.images?.topLeft ? (
@@ -135,7 +135,7 @@ function ProjectCard({
                   strokeWidth={1.3}
                 />
                 <div className="relative z-10 flex flex-col">
-                  <span className="text-[11px] uppercase tracking-[0.2em] text-white/65 font-light">
+                  <span className="text-[11px] uppercase tracking-[0.2em] text-white/70 font-light">
                     Architecture
                   </span>
                   <span className="text-white font-semibold uppercase tracking-tight text-sm sm:text-lg">
@@ -148,7 +148,7 @@ function ProjectCard({
 
           {/* Left bottom panel */}
           <div
-            className="relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] h-[clamp(160px,22vw,340px)] border border-[#D7E2EA]/15 flex items-end p-5 sm:p-7"
+            className="relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] h-[clamp(160px,22vw,340px)] border border-[#5BC0BE]/25 flex items-end p-5 sm:p-7"
             style={{ background: project.visuals.bottomLeftGradient }}
           >
             {project.images?.bottomLeft ? (
@@ -170,7 +170,7 @@ function ProjectCard({
                   strokeWidth={1.2}
                 />
                 <div className="relative z-10 flex flex-col gap-1">
-                  <span className="text-[11px] uppercase tracking-[0.2em] text-white/65 font-light">
+                  <span className="text-[11px] uppercase tracking-[0.2em] text-white/70 font-light">
                     Core Highlight
                   </span>
                   <span className="text-white font-bold uppercase tracking-tight text-base sm:text-xl leading-tight">
@@ -184,7 +184,7 @@ function ProjectCard({
 
         {/* Right column (60%): 1 tall panel with CSS iPhone mockup */}
         <div
-          className="md:col-span-7 relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] min-h-[290px] sm:min-h-[340px] h-full border border-[#D7E2EA]/15 flex items-center justify-center p-5 sm:p-8"
+          className="md:col-span-7 relative overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] min-h-[290px] sm:min-h-[340px] h-full border border-[#5BC0BE]/25 flex items-center justify-center p-5 sm:p-8"
           style={{ background: project.visuals.rightGradient }}
         >
           {project.images?.right ? (
@@ -202,16 +202,16 @@ function ProjectCard({
               />
 
               {/* CSS iPhone mockup frame */}
-              <div className="relative z-10 w-[230px] sm:w-[270px] rounded-[40px] border-[8px] border-[#0C0C0C] bg-[#100D16]/95 shadow-[0_24px_60px_rgba(0,0,0,0.65)] px-4 pt-3 pb-5 flex flex-col gap-3.5">
+              <div className="relative z-10 w-[230px] sm:w-[270px] rounded-[40px] border-[8px] border-[#0B132B] bg-[#1C2541]/95 shadow-[0_24px_60px_rgba(4,9,22,0.7)] px-4 pt-3 pb-5 flex flex-col gap-3.5">
                 {/* Dynamic Island / notch */}
                 <div
                   aria-hidden="true"
-                  className="w-20 h-4 bg-[#0C0C0C] rounded-full mx-auto border border-white/10"
+                  className="w-20 h-4 bg-[#0B132B] rounded-full mx-auto border border-[#5BC0BE]/20"
                 />
 
                 {/* App header inside phone */}
-                <div className="pt-1 pb-2 border-b border-white/10">
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-[#D7E2EA]/60 font-light truncate">
+                <div className="pt-1 pb-2 border-b border-[#3A506B]/60">
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-[#5BC0BE]/85 font-light truncate">
                     {project.visuals.mockupSubtitle}
                   </p>
                   <p className="text-white font-bold uppercase tracking-tight text-lg leading-tight truncate mt-0.5">
@@ -224,19 +224,19 @@ function ProjectCard({
                   {project.visuals.mockupRows.map((row) => (
                     <div
                       key={row.label}
-                      className="rounded-2xl bg-white/[0.06] border border-white/10 px-3.5 py-2.5 flex items-center justify-between gap-2"
+                      className="rounded-2xl bg-[#0B132B]/70 border border-[#3A506B]/70 px-3.5 py-2.5 flex items-center justify-between gap-2"
                     >
                       <div className="flex items-center gap-2.5 min-w-0">
                         <span
                           aria-hidden="true"
                           className="w-2.5 h-2.5 rounded-full shrink-0"
-                          style={{ backgroundColor: row.accent ?? '#B600A8' }}
+                          style={{ backgroundColor: row.accent ?? '#5BC0BE' }}
                         />
-                        <span className="text-[#D7E2EA] text-xs font-medium truncate">
+                        <span className="text-[#E6F1F5] text-xs font-medium truncate">
                           {row.label}
                         </span>
                       </div>
-                      <span className="text-[11px] text-[#D7E2EA]/65 font-light tabular-nums shrink-0">
+                      <span className="text-[11px] text-[#5BC0BE] font-light tabular-nums shrink-0">
                         {row.meta}
                       </span>
                     </div>
@@ -246,7 +246,7 @@ function ProjectCard({
                 {/* Home indicator bar */}
                 <div
                   aria-hidden="true"
-                  className="w-24 h-1 rounded-full bg-white/30 mx-auto mt-1"
+                  className="w-24 h-1 rounded-full bg-[#5BC0BE]/40 mx-auto mt-1"
                 />
               </div>
             </>
@@ -285,7 +285,7 @@ export function ProjectsSection() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="relative z-10 -mt-10 sm:-mt-12 md:-mt-14 bg-[#0C0C0C] rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] px-4 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-16"
+      className="relative z-10 -mt-10 sm:-mt-12 md:-mt-14 bg-[#0B132B] rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] px-4 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-16"
     >
       <div className="max-w-6xl mx-auto">
         <FadeIn delay={0} y={40}>
@@ -313,7 +313,7 @@ export function ProjectsSection() {
 
         {/* More work row */}
         <FadeIn delay={0.15} y={30} className="mt-20 sm:mt-28 md:mt-32">
-          <h3 className="text-[#D7E2EA]/60 font-medium uppercase tracking-[0.22em] text-xs sm:text-sm mb-5 text-center sm:text-left">
+          <h3 className="text-[#5BC0BE] font-medium uppercase tracking-[0.22em] text-xs sm:text-sm mb-5 text-center sm:text-left">
             More work
           </h3>
 
@@ -321,12 +321,12 @@ export function ProjectsSection() {
             {moreWork.map((item) => (
               <div
                 key={item.title}
-                className="rounded-3xl border border-[#D7E2EA]/25 bg-[#0C0C0C] p-6 transition-colors duration-200 hover:border-[#D7E2EA]/50"
+                className="rounded-3xl border border-[#3A506B]/70 bg-[#1C2541]/60 p-6 transition-colors duration-200 hover:border-[#5BC0BE]/70"
               >
-                <h4 className="text-[#D7E2EA] font-semibold uppercase tracking-wide text-base sm:text-lg">
+                <h4 className="text-[#E6F1F5] font-semibold uppercase tracking-wide text-base sm:text-lg">
                   {item.title}
                 </h4>
-                <p className="text-[#D7E2EA]/65 font-light text-sm sm:text-base leading-relaxed mt-1.5">
+                <p className="text-[#E6F1F5]/70 font-light text-sm sm:text-base leading-relaxed mt-1.5">
                   {item.description}
                 </p>
               </div>

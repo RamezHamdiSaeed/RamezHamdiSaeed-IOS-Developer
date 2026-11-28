@@ -1,7 +1,11 @@
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { FileText, Github, Linkedin, Mail } from 'lucide-react';
 import { personalData } from '../data';
 
-export function SocialRail() {
+interface SocialRailProps {
+  onOpenCv: () => void;
+}
+
+export function SocialRail({ onOpenCv }: SocialRailProps) {
   const items = [
     {
       label: 'GitHub',
@@ -28,7 +32,7 @@ export function SocialRail() {
       aria-label="Social links"
       className="hidden md:flex fixed left-5 lg:left-7 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-5"
     >
-      <div className="w-px h-10 bg-[#D7E2EA]/25" aria-hidden="true" />
+      <div className="w-px h-10 bg-[#3A506B]" aria-hidden="true" />
       {items.map((item) => (
         <a
           key={item.label}
@@ -36,12 +40,21 @@ export function SocialRail() {
           target={item.external ? '_blank' : undefined}
           rel={item.external ? 'noopener noreferrer' : undefined}
           aria-label={item.label}
-          className="text-[#D7E2EA]/70 hover:text-[#D7E2EA] transition-all duration-200 hover:-translate-y-0.5 p-1.5 rounded-full"
+          className="text-[#E6F1F5]/70 hover:text-[#5BC0BE] transition-all duration-200 hover:-translate-y-0.5 p-1.5 rounded-full"
         >
           {item.icon}
         </a>
       ))}
-      <div className="w-px h-10 bg-[#D7E2EA]/25" aria-hidden="true" />
+      <button
+        type="button"
+        onClick={onOpenCv}
+        aria-label="View CV"
+        title="View / Download CV"
+        className="text-[#E6F1F5]/70 hover:text-[#5BC0BE] transition-all duration-200 hover:-translate-y-0.5 p-1.5 rounded-full cursor-pointer"
+      >
+        <FileText className="w-5 h-5" aria-hidden="true" />
+      </button>
+      <div className="w-px h-10 bg-[#3A506B]" aria-hidden="true" />
     </aside>
   );
 }

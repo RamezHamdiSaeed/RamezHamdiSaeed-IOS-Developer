@@ -1,10 +1,14 @@
-import { Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { FileText, Github, Linkedin, Mail, Phone } from 'lucide-react';
 import { personalData } from '../data';
 import { ContactButton } from './ContactButton';
 import { FadeIn } from './FadeIn';
 import { LiveProjectButton } from './LiveProjectButton';
 
-export function ContactSection() {
+interface ContactSectionProps {
+  onOpenCv: () => void;
+}
+
+export function ContactSection({ onOpenCv }: ContactSectionProps) {
   const contactLinks = [
     {
       label: 'Email',
@@ -36,7 +40,7 @@ export function ContactSection() {
     <footer
       id="contact"
       aria-labelledby="contact-heading"
-      className="bg-[#0C0C0C] text-center py-24 px-5 sm:px-8 md:px-10"
+      className="bg-[#0B132B] text-center py-24 px-5 sm:px-8 md:px-10"
     >
       <div className="max-w-5xl mx-auto flex flex-col items-center">
         <FadeIn delay={0} y={40}>
@@ -49,7 +53,7 @@ export function ContactSection() {
         </FadeIn>
 
         <FadeIn delay={0.12} y={24} className="mt-6 sm:mt-8">
-          <p className="text-[#D7E2EA] font-light text-[clamp(1rem,2vw,1.35rem)] leading-relaxed max-w-xl">
+          <p className="text-[#E6F1F5] font-light text-[clamp(1rem,2vw,1.35rem)] leading-relaxed max-w-xl">
             {personalData.contactSubtitle}
           </p>
         </FadeIn>
@@ -65,8 +69,16 @@ export function ContactSection() {
                 icon={item.icon}
               />
             ))}
+            <button
+              type="button"
+              onClick={onOpenCv}
+              className="inline-flex items-center justify-center gap-2.5 whitespace-nowrap shrink-0 rounded-full border-2 border-[#5BC0BE] text-[#E6F1F5] font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base transition-colors duration-200 hover:bg-[#5BC0BE]/15 cursor-pointer"
+            >
+              <FileText className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+              <span>View CV</span>
+            </button>
           </div>
-          <p className="mt-5 text-[#D7E2EA]/60 font-light text-xs sm:text-sm tracking-wide">
+          <p className="mt-5 text-[#5BC0BE]/80 font-light text-xs sm:text-sm tracking-wide">
             {personalData.email} · {personalData.phone}
           </p>
         </FadeIn>
@@ -76,7 +88,7 @@ export function ContactSection() {
         </FadeIn>
 
         <FadeIn delay={0.4} y={16} className="mt-20 sm:mt-24">
-          <p className="text-[#D7E2EA]/50 font-light text-xs sm:text-sm tracking-wide">
+          <p className="text-[#E6F1F5]/50 font-light text-xs sm:text-sm tracking-wide">
             {personalData.copyright}
           </p>
         </FadeIn>

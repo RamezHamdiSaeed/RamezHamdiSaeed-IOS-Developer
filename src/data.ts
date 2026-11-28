@@ -117,7 +117,9 @@ export const personalData = {
   phone: '01092488323',
   linkedin: 'https://www.linkedin.com/in/ramez-hamdi',
   github: 'https://github.com/RamezHamdiSaeed',
-  portrait: '/assets/aistudio/WhatsApp_Image_2026-06-16_at_6.29.13_PM_5c94caba.jpeg',
+  cvUrl: '/assets/aistudio/Ramez_Hamdi_Saeed-IOS-CV_e178c6c5.pdf',
+  cvPages: ['/assets/cv-page-1.png', '/assets/cv-page-2.png'],
+  portrait: '/src/assets/images/ramez_apple_portrait_1795854482585.jpg',
   heroSubtitle:
     'an ios developer building fast, reliable and beautifully engineered mobile apps',
   aboutText:
@@ -263,20 +265,20 @@ export const projects: ProjectItem[] = [
     },
     visuals: {
       topLeftGradient:
-        'linear-gradient(135deg, #18011F 0%, #7621B0 55%, #B600A8 100%)',
+        'linear-gradient(135deg, #0B132B 0%, #1C2541 48%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(145deg, #120618 0%, #581585 45%, #BE4C00 100%)',
+        'linear-gradient(145deg, #0B132B 0%, #3A506B 55%, #5BC0BE 100%)',
       rightGradient:
-        'linear-gradient(160deg, #1C0524 0%, #6D1B9E 52%, #B600A8 85%, #BE4C00 100%)',
+        'linear-gradient(160deg, #0B132B 0%, #1C2541 45%, #3A506B 75%, #5BC0BE 100%)',
       topLeftIcon: 'Music',
       bottomLeftIcon: 'Radio',
       topLeftCaption: 'Gapless AVAudioEngine',
       bottomLeftCaption: 'Dual Player Nodes',
       mockupSubtitle: 'Audio Player · Swift + Pigeon',
       mockupRows: [
-        { label: 'Crossfade Engine', meta: '0ms gap', accent: '#B600A8' },
-        { label: 'Playback Monitor', meta: 'Healthy', accent: '#7621B0' },
-        { label: 'Analytics Builder', meta: '3 sinks', accent: '#BE4C00' },
+        { label: 'Crossfade Engine', meta: '0ms gap', accent: '#5BC0BE' },
+        { label: 'Playback Monitor', meta: 'Healthy', accent: '#7CE0DE' },
+        { label: 'Analytics Builder', meta: '3 sinks', accent: '#3A506B' },
       ],
     },
   },
@@ -294,20 +296,20 @@ export const projects: ProjectItem[] = [
     buttonExternal: false,
     visuals: {
       topLeftGradient:
-        'linear-gradient(135deg, #16041D 0%, #8A158E 55%, #BE4C00 100%)',
+        'linear-gradient(135deg, #1C2541 0%, #3A506B 52%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(155deg, #18011F 0%, #4E1B8A 58%, #9D2493 100%)',
+        'linear-gradient(155deg, #0B132B 0%, #1C2541 55%, #3A506B 100%)',
       rightGradient:
-        'linear-gradient(150deg, #190521 0%, #7621B0 48%, #BE4C00 100%)',
+        'linear-gradient(150deg, #0B132B 0%, #3A506B 54%, #5BC0BE 100%)',
       topLeftIcon: 'MapPin',
       bottomLeftIcon: 'Wifi',
       topLeftCaption: 'Live Map Navigation',
       bottomLeftCaption: 'WebSocket Order Sync',
       mockupSubtitle: 'Fleet Dispatch · Live View',
       mockupRows: [
-        { label: 'Driver Route #412', meta: 'En route', accent: '#BE4C00' },
-        { label: 'Order Socket Stream', meta: 'Live', accent: '#B600A8' },
-        { label: 'Vendor Dispatch', meta: '14 active', accent: '#7621B0' },
+        { label: 'Driver Route #412', meta: 'En route', accent: '#5BC0BE' },
+        { label: 'Order Socket Stream', meta: 'Live', accent: '#7CE0DE' },
+        { label: 'Vendor Dispatch', meta: '14 active', accent: '#3A506B' },
       ],
     },
   },
@@ -325,20 +327,20 @@ export const projects: ProjectItem[] = [
     buttonExternal: false,
     visuals: {
       topLeftGradient:
-        'linear-gradient(140deg, #1B0422 0%, #9E1499 50%, #7621B0 100%)',
+        'linear-gradient(140deg, #0B132B 0%, #2C415C 50%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(135deg, #18011F 0%, #6D1D8E 55%, #C45308 100%)',
+        'linear-gradient(135deg, #1C2541 0%, #3A506B 60%, #4BA9A8 100%)',
       rightGradient:
-        'linear-gradient(165deg, #16021D 0%, #7B1E9F 50%, #B600A8 100%)',
+        'linear-gradient(165deg, #0B132B 0%, #1C2541 42%, #3A506B 78%, #5BC0BE 100%)',
       topLeftIcon: 'ScanBarcode',
       bottomLeftIcon: 'Activity',
       topLeftCaption: 'Fast Barcode Capture',
       bottomLeftCaption: 'Shelf Audit Reports',
       mockupSubtitle: 'Retail Ops · UIKit',
       mockupRows: [
-        { label: 'SKU Stock Scan', meta: '248 items', accent: '#B600A8' },
-        { label: 'Expiry & Missing', meta: '4 flagged', accent: '#BE4C00' },
-        { label: 'Rep Attendance', meta: 'Checked in', accent: '#7621B0' },
+        { label: 'SKU Stock Scan', meta: '248 items', accent: '#5BC0BE' },
+        { label: 'Expiry & Missing', meta: '4 flagged', accent: '#7CE0DE' },
+        { label: 'Rep Attendance', meta: 'Checked in', accent: '#3A506B' },
       ],
     },
   },
@@ -356,20 +358,20 @@ export const projects: ProjectItem[] = [
     buttonExternal: false,
     visuals: {
       topLeftGradient:
-        'linear-gradient(130deg, #18011F 0%, #641E96 45%, #BE4C00 100%)',
+        'linear-gradient(130deg, #0B132B 0%, #3A506B 52%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(150deg, #140219 0%, #A60A9D 58%, #7621B0 100%)',
+        'linear-gradient(150deg, #0B132B 0%, #1C2541 48%, #5BC0BE 100%)',
       rightGradient:
-        'linear-gradient(155deg, #18011F 0%, #7621B0 45%, #B600A8 78%, #BE4C00 100%)',
+        'linear-gradient(155deg, #0B132B 0%, #1C2541 40%, #3A506B 72%, #5BC0BE 100%)',
       topLeftIcon: 'CreditCard',
       bottomLeftIcon: 'Shield',
       topLeftCaption: 'Modular Checkout SDK',
       bottomLeftCaption: 'Loyalty & Vouchers',
       mockupSubtitle: 'Payment Flows · iOS SDK',
       mockupRows: [
-        { label: 'Seamless Order', meta: 'Tokenized', accent: '#7621B0' },
-        { label: 'Loyalty & Voucher', meta: 'Applied', accent: '#BE4C00' },
-        { label: '3P Provider Hook', meta: 'Extensible', accent: '#B600A8' },
+        { label: 'Seamless Order', meta: 'Tokenized', accent: '#5BC0BE' },
+        { label: 'Loyalty & Voucher', meta: 'Applied', accent: '#7CE0DE' },
+        { label: '3P Provider Hook', meta: 'Extensible', accent: '#3A506B' },
       ],
     },
   },
@@ -388,20 +390,20 @@ export const projects: ProjectItem[] = [
     buttonIcon: 'Github',
     visuals: {
       topLeftGradient:
-        'linear-gradient(135deg, #1B0322 0%, #B600A8 55%, #BE4C00 100%)',
+        'linear-gradient(135deg, #1C2541 0%, #3A506B 48%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(145deg, #15031B 0%, #7621B0 60%, #9E1B8E 100%)',
+        'linear-gradient(145deg, #0B132B 0%, #2B3E59 58%, #5BC0BE 100%)',
       rightGradient:
-        'linear-gradient(160deg, #18011F 0%, #9A0E95 50%, #BE4C00 100%)',
+        'linear-gradient(160deg, #0B132B 0%, #3A506B 52%, #5BC0BE 100%)',
       topLeftIcon: 'ShoppingBag',
       bottomLeftIcon: 'Smartphone',
       topLeftCaption: 'Curated Storefront',
       bottomLeftCaption: 'Smooth Checkout UX',
       mockupSubtitle: 'Commerce · Native Swift',
       mockupRows: [
-        { label: 'Catalog Browse', meta: '60fps list', accent: '#B600A8' },
-        { label: 'Cart Summary', meta: '3 items', accent: '#7621B0' },
-        { label: 'Express Checkout', meta: 'Verified', accent: '#BE4C00' },
+        { label: 'Catalog Browse', meta: '60fps list', accent: '#5BC0BE' },
+        { label: 'Cart Summary', meta: '3 items', accent: '#7CE0DE' },
+        { label: 'Express Checkout', meta: 'Verified', accent: '#3A506B' },
       ],
     },
   },
@@ -419,20 +421,20 @@ export const projects: ProjectItem[] = [
     buttonExternal: false,
     visuals: {
       topLeftGradient:
-        'linear-gradient(140deg, #18011F 0%, #6A1CA0 52%, #B600A8 100%)',
+        'linear-gradient(140deg, #0B132B 0%, #1C2541 45%, #5BC0BE 100%)',
       bottomLeftGradient:
-        'linear-gradient(155deg, #140319 0%, #862189 48%, #BE4C00 100%)',
+        'linear-gradient(155deg, #0B132B 0%, #3A506B 55%, #4CA7A8 100%)',
       rightGradient:
-        'linear-gradient(155deg, #16031C 0%, #7621B0 55%, #B600A8 100%)',
+        'linear-gradient(155deg, #0B132B 0%, #1C2541 48%, #3A506B 80%, #5BC0BE 100%)',
       topLeftIcon: 'Film',
       bottomLeftIcon: 'Layers',
       topLeftCaption: 'Media Discovery',
       bottomLeftCaption: 'GetX State Flow',
       mockupSubtitle: 'Streaming Catalog · Flutter',
       mockupRows: [
-        { label: 'Featured Releases', meta: 'Updated', accent: '#B600A8' },
-        { label: 'Watchlist Sync', meta: 'GetX', accent: '#7621B0' },
-        { label: 'Category Filters', meta: 'Instant', accent: '#BE4C00' },
+        { label: 'Featured Releases', meta: 'Updated', accent: '#5BC0BE' },
+        { label: 'Watchlist Sync', meta: 'GetX', accent: '#7CE0DE' },
+        { label: 'Category Filters', meta: 'Instant', accent: '#3A506B' },
       ],
     },
   },

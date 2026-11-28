@@ -45,9 +45,9 @@ function CornerGlassTile({
                   delay: floatDelay,
                 }
           }
-          className="w-full h-full rounded-3xl p-[1.5px] bg-gradient-to-br from-[#D7E2EA]/35 via-[#7621B0]/45 to-[#B600A8]/25 glass-tile-glow opacity-55 sm:opacity-85 md:opacity-100"
+          className="w-full h-full rounded-3xl p-[1.5px] bg-gradient-to-br from-[#5BC0BE]/55 via-[#3A506B]/60 to-[#1C2541]/40 glass-tile-glow opacity-55 sm:opacity-85 md:opacity-100"
         >
-          <div className="w-full h-full rounded-[22.5px] bg-[#140D1B]/80 backdrop-blur-md flex items-center justify-center">
+          <div className="w-full h-full rounded-[22.5px] bg-[#1C2541]/85 backdrop-blur-md flex items-center justify-center">
             {icon}
           </div>
         </motion.div>
@@ -61,32 +61,32 @@ export function AboutSection() {
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="relative min-h-screen flex items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden bg-[#0C0C0C]"
+      className="relative min-h-screen flex items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden bg-[#0B132B]"
     >
       {/* Four decorative glass corner tiles */}
       <CornerGlassTile
-        icon={<Smartphone className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#D7E2EA]" strokeWidth={1.5} />}
+        icon={<Smartphone className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#5BC0BE]" strokeWidth={1.5} />}
         positionClass="top-[4%] left-[1%] sm:left-[2%] md:left-[4%]"
         fadeDelay={0.1}
         fadeX={-80}
         floatDelay={0}
       />
       <CornerGlassTile
-        icon={<Music className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#D7E2EA]" strokeWidth={1.5} />}
+        icon={<Music className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#5BC0BE]" strokeWidth={1.5} />}
         positionClass="bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%]"
         fadeDelay={0.25}
         fadeX={-80}
         floatDelay={1.2}
       />
       <CornerGlassTile
-        icon={<Code2 className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#D7E2EA]" strokeWidth={1.5} />}
+        icon={<Code2 className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#5BC0BE]" strokeWidth={1.5} />}
         positionClass="top-[4%] right-[1%] sm:right-[2%] md:right-[4%]"
         fadeDelay={0.15}
         fadeX={80}
         floatDelay={0.6}
       />
       <CornerGlassTile
-        icon={<CreditCard className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#D7E2EA]" strokeWidth={1.5} />}
+        icon={<CreditCard className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-[#5BC0BE]" strokeWidth={1.5} />}
         positionClass="bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%]"
         fadeDelay={0.3}
         fadeX={80}
@@ -108,7 +108,7 @@ export function AboutSection() {
           <div className="flex flex-col items-center gap-8 sm:gap-10">
             <AnimatedText
               text={personalData.aboutText}
-              className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[560px] text-[clamp(1rem,2vw,1.35rem)]"
+              className="text-[#E6F1F5] font-medium text-center leading-relaxed max-w-[560px] text-[clamp(1rem,2vw,1.35rem)]"
             />
 
             <FadeIn delay={0.15} y={20}>
@@ -116,7 +116,7 @@ export function AboutSection() {
                 {personalData.aboutPills.map((pill) => (
                   <span
                     key={pill}
-                    className="text-[#D7E2EA] font-light uppercase tracking-wide text-xs sm:text-sm border border-[#D7E2EA]/30 rounded-full px-5 py-2 whitespace-nowrap"
+                    className="text-[#E6F1F5] font-light uppercase tracking-wide text-xs sm:text-sm border border-[#5BC0BE]/40 bg-[#1C2541]/60 rounded-full px-5 py-2 whitespace-nowrap"
                   >
                     {pill}
                   </span>

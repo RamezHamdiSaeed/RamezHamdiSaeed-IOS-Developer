@@ -59,7 +59,7 @@ export function MarqueeSection() {
     <section
       ref={sectionRef}
       aria-label="Technology stack"
-      className="bg-[#0C0C0C] pt-24 sm:pt-32 md:pt-40 pb-10 overflow-hidden"
+      className="bg-[#0B132B] pt-24 sm:pt-32 md:pt-40 pb-10 overflow-hidden"
     >
       <div className="flex flex-col gap-3">
         {/* Row 1: moves RIGHT on scroll */}
@@ -76,11 +76,11 @@ export function MarqueeSection() {
             {tripledRowOne.map((item, idx) => (
               <div
                 key={`row1-${item.label}-${idx}`}
-                className="rounded-2xl border border-[#D7E2EA]/20 bg-gradient-to-br from-[#15101c] to-[#0C0C0C] px-8 h-[120px] sm:h-[150px] min-w-[280px] flex items-center justify-center gap-4 text-[#D7E2EA] font-black uppercase tracking-tight text-2xl sm:text-4xl shrink-0 select-none"
+                className="rounded-2xl border border-[#3A506B]/60 bg-gradient-to-br from-[#1C2541] to-[#0B132B] px-8 h-[120px] sm:h-[150px] min-w-[280px] flex items-center justify-center gap-4 text-[#E6F1F5] font-black uppercase tracking-tight text-2xl sm:text-4xl shrink-0 select-none"
               >
                 <DynamicIcon
                   name={item.icon}
-                  className="w-6 h-6 sm:w-8 sm:h-8 text-[#D7E2EA]/80 shrink-0"
+                  className="w-6 h-6 sm:w-8 sm:h-8 text-[#5BC0BE] shrink-0"
                   strokeWidth={2}
                 />
                 <span className="whitespace-nowrap">{item.label}</span>
@@ -103,11 +103,11 @@ export function MarqueeSection() {
             {tripledRowTwo.map((item, idx) => (
               <div
                 key={`row2-${item.label}-${idx}`}
-                className="rounded-2xl border border-[#D7E2EA]/20 bg-gradient-to-br from-[#15101c] to-[#0C0C0C] px-8 h-[120px] sm:h-[150px] min-w-[280px] flex items-center justify-center gap-4 text-[#D7E2EA] font-black uppercase tracking-tight text-2xl sm:text-4xl shrink-0 select-none"
+                className="rounded-2xl border border-[#3A506B]/60 bg-gradient-to-br from-[#1C2541] to-[#0B132B] px-8 h-[120px] sm:h-[150px] min-w-[280px] flex items-center justify-center gap-4 text-[#E6F1F5] font-black uppercase tracking-tight text-2xl sm:text-4xl shrink-0 select-none"
               >
                 <DynamicIcon
                   name={item.icon}
-                  className="w-6 h-6 sm:w-8 sm:h-8 text-[#D7E2EA]/80 shrink-0"
+                  className="w-6 h-6 sm:w-8 sm:h-8 text-[#5BC0BE] shrink-0"
                   strokeWidth={2}
                 />
                 <span className="whitespace-nowrap">{item.label}</span>
