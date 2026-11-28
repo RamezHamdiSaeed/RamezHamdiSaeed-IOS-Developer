@@ -30,7 +30,7 @@ export function SocialRail({ onOpenCv }: SocialRailProps) {
   return (
     <aside
       aria-label="Social links"
-      className="hidden md:flex fixed left-5 lg:left-7 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-5"
+      className="hidden md:flex fixed left-3 lg:left-4 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-5 rounded-full bg-[#0B132B]/85 px-2.5 py-4 backdrop-blur-sm shadow-[0_8px_30px_rgba(4,9,22,0.45)]"
     >
       <div className="w-px h-10 bg-[#3A506B]" aria-hidden="true" />
       {items.map((item) => (
